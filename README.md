@@ -22,7 +22,7 @@ Reference configuration for **1920×1080 / 165 Hz**, keyboard and mouse, primari
 | Setting | Value |
 | --- | --- |
 | High-precision mouse | On |
-| Mouse DPI | 520 DPI |
+| Mouse DPI | 820 DPI |
 | osu!lazer mouse sensitivity | 1.0× (520 effective DPI) |
 | Confine cursor | During gameplay |
 | Disable mouse clicks / wheel volume | On when tapping with keyboard / On |
